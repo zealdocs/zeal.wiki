@@ -2,6 +2,12 @@
 
 ## Contents
 * [[Build Instructions]]
+  * Linux:
+    * [[ArchLinux|Build Instructions for ArchLinux]]
+    * [[Debian Family|Build Instructions for Debian Family]] (Ubuntu, Mint)
+    * [[RedHat Family|Build Instructions for RedHat Family]] (Fedora, CentOS)
+  * [[Windows|Build Instructions for Windows]]
+  * [[OS X|Build Instructions for OS X]] (unsupported)
 
 ## Links
 * [Zeal Homepage](https://zealdocs.org)
