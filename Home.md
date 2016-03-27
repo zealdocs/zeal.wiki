@@ -9,7 +9,3 @@
   * [[Windows|Build Instructions for Windows]]
   * [[OS X|Build Instructions for OS X]] (unsupported)
 * [[Third Party Resources]] - A list of docsets and docset generators.
-
-## Links
-* [Zeal Homepage](https://zealdocs.org)
-* [Downloads](https://zealdocs.org/download.html)
