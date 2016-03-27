@@ -9,7 +9,7 @@
 * [Lucee](http://docs.lucee.org/download.html)
 * [Crystal](https://github.com/5t111111/crystal-dash-docset)
 * [Jekyll](https://github.com/damir-cuturic/jekyll.docset)
-* [scala-dash](https://github.com/cvogt/scala-dash) - a set of docsets for Scala, Slick, Spray, Playframework, Sbt, Ammonite, cats, leaning scalaz, doobie, fastparse, Hand-on Scala.js, PPrint, ScalaTags, Scalatex, and uPickle.
+* [scala-dash](https://github.com/cvogt/scala-dash) - a set of docsets for Scala, Slick, Spray, Play Framework, Sbt, Ammonite, cats, leaning scalaz, doobie, fastparse, Hand-on Scala.js, PPrint, ScalaTags, Scalatex, and uPickle.
 
 ## Docset Generators
 * [technosophos/dashing](https://github.com/technosophos/dashing) - a general purpose tool for starting with some HTML documentation and generating Dash documentation. Written in Go.
