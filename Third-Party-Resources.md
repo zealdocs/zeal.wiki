@@ -1,1 +1,17 @@
-* https://github.com/technosophos/dashing
+## Docsets
+* [Snowkit.docset](https://github.com/Marc010/Snowkit.docset)
+* [dash-haskell](https://github.com/jfeltz/dash-haskell)
+* [rfcdash](https://github.com/willnorris/rfcdash/)
+* [GTK-Zeal-Docset](https://github.com/AhmadHamzeei/GTK-Zeal-Docset)
+* [NSIS](https://github.com/idleberg/NSIS.docset) ([wiki](http://nsis.sourceforge.net/mediawiki/index.php?title=NSIS.docset))
+* [Git](https://github.com/iamaziz/git-dash)
+* [Rhino Python Script](http://discourse.mcneel.com/t/rhino-python-dash-docset/6399) - doesn't work on Linux
+* [Lucee](http://docs.lucee.org/download.html)
+* [Crystal](https://github.com/5t111111/crystal-dash-docset)
+* [Jekyll](https://github.com/damir-cuturic/jekyll.docset)
+
+## Docset Generators
+* [technosophos/dashing](https://github.com/technosophos/dashing) - a general purpose tool for starting with some HTML documentation and generating Dash documentation. Written in Go.
+* [brynbellomy/dash-docset-generator](https://github.com/brynbellomy/dash-docset-generator) - Node.js command line tool that generates Dash docsets from HTML, JSON, YAML, etc.
+* [otsaloma/docsets](https://github.com/otsaloma/docsets) - a set of scripts to generate docsets for Bash, CSS, DOS, Emacs-Lisp, GDK, GLib, GObject, GTK+, Gio, HTML, JavaScript, LaTeX, Leaflet, Make, Pango, Python, QML, Silica and jQuery.
+* [jberkel/wiktionary-dash-docset](https://bitbucket.org/jberkel/wiktionary-dash-docset) - a small Python script to generate a Wiktionary docset (modules + templates).
