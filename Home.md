@@ -8,4 +8,8 @@
     * [[RedHat Family|Build Instructions for RedHat Family]] (Fedora, CentOS)
   * [[Windows|Build Instructions for Windows]]
   * [[OS X|Build Instructions for OS X]] (unsupported)
+* Document Formats:
+  * [[Dash Docset Format]]
+  * [[Xcode Docset Format]]
+  * [[Xcode Feed Format]]
 * [[Third Party Resources]] - A list of docsets and docset generators.
