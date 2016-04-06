@@ -17,6 +17,8 @@ brew install qt5 libarchive
 ```bash
 /usr/local/opt/qt5/bin/qmake INCLUDEPATH+=/usr/local/opt/libarchive/include "LIBS+=-L/usr/local/opt/libarchive/lib -larchive"
 make
+cd bin
+/usr/local/opt/qt5/bin/macdeployqt Zeal.app
 ```
 ## Installation
 Grab `Zeal.app` from `bin` subdirectory, and move it to `Applications`.
