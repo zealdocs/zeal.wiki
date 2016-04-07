@@ -16,3 +16,4 @@
 * [brynbellomy/dash-docset-generator](https://github.com/brynbellomy/dash-docset-generator) - Node.js command line tool that generates Dash docsets from HTML, JSON, YAML, etc.
 * [otsaloma/docsets](https://github.com/otsaloma/docsets) - a set of scripts to generate docsets for Bash, CSS, DOS, Emacs-Lisp, GDK, GLib, GObject, GTK+, Gio, HTML, JavaScript, LaTeX, Leaflet, Make, Pango, Python, QML, Silica, and jQuery.
 * [jberkel/wiktionary-dash-docset](https://bitbucket.org/jberkel/wiktionary-dash-docset) - a small Python script to generate a Wiktionary docset (modules + templates).
+* [hynek/doc2dash/](https://github.com/hynek/doc2dash) - Python app for generating docsets from Sphinx / pydoctor sources
