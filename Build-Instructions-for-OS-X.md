@@ -15,8 +15,6 @@ brew install qt5 libarchive
 ## Building Zeal
 
 ```bash
-git clone https://github.com/zealdocs/zeal.git
-cd zeal
 /usr/local/opt/qt5/bin/qmake INCLUDEPATH+=/usr/local/opt/libarchive/include "LIBS+=-L/usr/local/opt/libarchive/lib -larchive"
 make
 cd bin
