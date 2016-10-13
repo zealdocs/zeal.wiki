@@ -1,4 +1,5 @@
 ## Docsets
+* [D/Phobos](https://github.com/trishume/d-phobos-docset)
 * [Snowkit.docset](https://github.com/Marc010/Snowkit.docset)
 * [dash-haskell](https://github.com/jfeltz/dash-haskell)
 * [rfcdash](https://github.com/willnorris/rfcdash/)
