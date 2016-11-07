@@ -12,6 +12,7 @@
 * [Jekyll](https://github.com/damir-cuturic/jekyll.docset)
 * [scala-dash](https://github.com/cvogt/scala-dash) - a set of docsets for Scala, Slick, Spray, Play Framework, Sbt, Ammonite, cats, leaning scalaz, doobie, fastparse, Hand-on Scala.js, PPrint, ScalaTags, Scalatex, and uPickle.
 * [Preside CMS](https://docs.presidecms.com/download.html)
+* [PostgreSQL](https://github.com/drbraden/pgdash)
 
 ## Docset Generators
 * [technosophos/dashing](https://github.com/technosophos/dashing) - a general purpose tool for starting with some HTML documentation and generating Dash documentation. Written in Go.
