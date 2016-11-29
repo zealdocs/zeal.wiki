@@ -5,13 +5,13 @@
 * [D/Phobos](https://github.com/trishume/d-phobos-docset)
 * [Git](https://github.com/iamaziz/git-dash)
 * [GTK-Zeal-Docset](https://github.com/AhmadHamzeei/GTK-Zeal-Docset)
+* [Jekyll](https://github.com/damir-cuturic/jekyll.docset)
 * [Lucee](http://docs.lucee.org/download.html)
 * [NSIS](https://github.com/idleberg/NSIS.docset) ([wiki](http://nsis.sourceforge.net/mediawiki/index.php?title=NSIS.docset))
 * [PostgreSQL](https://github.com/drbraden/pgdash)
 * [Preside CMS](https://docs.presidecms.com/download.html)
 * [rfcdash](https://github.com/willnorris/rfcdash/)
 * [Rhino Python Script](http://discourse.mcneel.com/t/rhino-python-dash-docset/6399) (doesn't work on Linux)
-* [Jekyll](https://github.com/damir-cuturic/jekyll.docset)
 * [scala-dash](https://github.com/cvogt/scala-dash) - a set of docsets for Scala, Slick, Spray, Play Framework, Sbt, Ammonite, cats, leaning scalaz, doobie, fastparse, Hand-on Scala.js, PPrint, ScalaTags, Scalatex, and uPickle.
 * [Snowkit.docset](https://github.com/Marc010/Snowkit.docset)
 
