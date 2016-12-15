@@ -6,6 +6,7 @@
 * [Git](https://github.com/iamaziz/git-dash)
 * [GTK-Zeal-Docset](https://github.com/AhmadHamzeei/GTK-Zeal-Docset)
 * [Jekyll](https://github.com/damir-cuturic/jekyll.docset)
+* [Kotlin](https://github.com/sirlantis/kotlin-docset)
 * [Lucee](http://docs.lucee.org/download.html)
 * [NSIS](https://github.com/idleberg/NSIS.docset) ([wiki](http://nsis.sourceforge.net/mediawiki/index.php?title=NSIS.docset))
 * [PostgreSQL](https://github.com/drbraden/pgdash)
