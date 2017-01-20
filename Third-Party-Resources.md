@@ -9,6 +9,7 @@
 * [Kotlin](https://github.com/sirlantis/kotlin-docset)
 * [Lucee](http://docs.lucee.org/download.html)
 * [NSIS](https://github.com/idleberg/NSIS.docset) ([wiki](http://nsis.sourceforge.net/mediawiki/index.php?title=NSIS.docset))
+* [ObsPy](http://docsets.obspy.org/)
 * [PostgreSQL](https://github.com/drbraden/pgdash)
 * [Preside CMS](https://docs.presidecms.com/download.html)
 * [rfcdash](https://github.com/willnorris/rfcdash/)
