@@ -26,6 +26,7 @@
 * [doxytag2zealdb](https://gitlab.com/vedvyas/doxytag2zealdb) - creates a SQLite3 database from a Doxygen tag file to enable searchable Doxygen docsets with categorized entries.
 
 ## Other (un)related documentation projects
+* [DocFX](http://dotnet.github.io/docfx/)
 * [OverAPI](http://overapi.com/)
 * [Tarpon](https://github.com/techwizrd/tarpon)
 * [Valadoc](https://valadoc.org/)
