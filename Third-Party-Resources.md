@@ -24,3 +24,8 @@
 * [hynek/doc2dash](https://github.com/hynek/doc2dash) - Python app for generating docsets from Sphinx / pydoctor sources
 * [docset for gem](https://gist.github.com/toch/77ce4210e962cb73782d003a89f17dcd) - a Bash script to generate docsets from Ruby gems.
 * [doxytag2zealdb](https://gitlab.com/vedvyas/doxytag2zealdb) - creates a SQLite3 database from a Doxygen tag file to enable searchable Doxygen docsets with categorized entries.
+
+## Other (un)related documentation projects
+* [OverAPI](http://overapi.com/)
+* [Tarpon](https://github.com/techwizrd/tarpon)
+* [Valadoc](https://valadoc.org/)
