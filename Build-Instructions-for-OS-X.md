@@ -8,7 +8,13 @@ Use one of the following methods, based on which package manager you use.
 
 #### Homebrew
 ```bash
-brew install qt5 libarchive
+brew install qt@5.5 libarchive
+```
+
+You may choose to link `qt`, as the brew formula is 'keg-only', which avoids writing the full path to the `qmake` executable below. You may do so by:
+
+```bash
+brew link qt@5.5 --force
 ```
 
 #### MacPorts
@@ -28,9 +34,11 @@ git clone https://github.com/zealdocs/zeal.git
 ### Compiling
 #### Homebrew
 
+Replace the full path to `qmake` with just the name of the command, if you linked `qt` as described above.
+
 ```bash
-/usr/local/opt/qt5/bin/qmake INCLUDEPATH+=/usr/local/opt/libarchive/include "LIBS+=-L/usr/local/opt/libarchive/lib -larchive"
-make
+/usr/local/Cellar/qt@5.5/5.5.1_1/bin/qmake INCLUDEPATH+=/usr/local/opt/libarchive/include "LIBS+=-L/usr/local/opt/libarchive/lib -larchive"
+make SUBLIBS="-L/usr/local/opt/libarchive/lib -larchive -lsqlite3"
 ```
 
 #### MacPorts
