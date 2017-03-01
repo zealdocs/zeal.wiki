@@ -54,6 +54,15 @@ cd bin
 /opt/local/libexec/qt5/bin/macdeployqt Zeal.app
 ```
 
+#### Homebrew
+Create an application bundle:
+
+Replace the full path to `macdeployqt` with just the name of the command, if you linked `qt` as described above.
+
+```` bash
+cd bin
+/usr/local/Cellar/qt@5.5/5.5.1_1/bin/macdeployqt Zeal.app
+````
 ## Installation
 
 Simply move `Zeal.app` to your `Applications` directory.
