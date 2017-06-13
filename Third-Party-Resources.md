@@ -26,6 +26,7 @@
 * [doxytag2zealdb](https://gitlab.com/vedvyas/doxytag2zealdb) - creates a SQLite3 database from a Doxygen tag file to enable searchable Doxygen docsets with categorized entries.
 * [dash-haskell](https://github.com/jfeltz/dash-haskell)
 * [javadoc2dash](https://github.com/iamthechad/javadoc2dash)
+* [william8th/javadocset](https://github.com/william8th/javadocset/)
 
 ## Other (un)related documentation projects
 * [DocFX](http://dotnet.github.io/docfx/)
