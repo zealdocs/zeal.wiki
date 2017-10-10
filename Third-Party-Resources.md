@@ -34,3 +34,4 @@
 * [Tarpon](https://github.com/techwizrd/tarpon)
 * [Valadoc](https://valadoc.org/)
 * [Docs for Xcode](https://documancer.com/xcode/)
+* [devhints.io](https://devhints.io/) ([GitHub](https://github.com/rstacruz/cheatsheets))
