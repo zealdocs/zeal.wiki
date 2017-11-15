@@ -1,16 +1,16 @@
 ## Installing dependencies
-```shell
+```sh
 sudo apt-get install libqt5webkit5-dev libqt5x11extras5-dev libarchive-dev libsqlite3-dev libxcb-keysyms1-dev
 ```
 
 ## Building Zeal
-```shell
+```sh
 mkdir build && cd build
 cmake ..
 make
 ```
 
 ## Installation
-```shell
+```sh
 sudo make install
 ```
