@@ -7,7 +7,7 @@
     * [[Debian Family|Build Instructions for Debian Family]] (Ubuntu, Mint)
     * [[RedHat Family|Build Instructions for RedHat Family]] (Fedora, CentOS)
   * [[Windows|Build Instructions for Windows]]
-  * [[OS X|Build Instructions for OS X]] (unsupported)
+  * [[macOS|Build Instructions for macOS]] (unsupported)
 * Document Formats:
   * [[Dash Docset Format]]
   * [[Xcode Docset Format]]
