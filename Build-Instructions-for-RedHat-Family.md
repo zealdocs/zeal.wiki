@@ -1,15 +1,16 @@
 ## Installing dependencies
-```shell
-sudo yum install qt5-qtbase-devel qt5-qtwebkit-devel qt5-qtx11extras-devel libarchive-devel xcb-util-keysyms-devel
+```sh
+sudo yum install qt5-qtbase-devel qt5-qtwebkit-devel qt5-qtx11extras-devel libarchive-devel sqlite-devel xcb-util-keysyms-devel
 ```
 
 ## Building Zeal
-```shell
-qmake
+```sh
+mkdir build && cd build
+cmake ..
 make
 ```
 
 ## Installation
-```shell
+```sh
 sudo make install
 ```
