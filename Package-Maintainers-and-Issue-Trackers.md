@@ -1,3 +1,9 @@
+## Packages
+
+The are many downstream projects that provide packaged versions of Zeal. Please use the table below for the information about existing packages, and their corresponding maintainers and issue trackers.
+
+**IMPORTANT**: Please do **NOT** report package specific problems in the [zealdocs/zeal](https://github.com/zealdocs/zeal) issue tracker!
+
 ### Linux
 
 | Package | Maintainer(s) | Issue Tracker |
@@ -12,3 +18,5 @@
 | [Chocolatey](https://chocolatey.org/packages?q=zeal) | [Stefan Zwanenburg](https://github.com/otaconix) | [zealdocs/packaging-chocolatey](https://github.com/zealdocs/packaging-chocolatey/issues) |
 | [MSI](https://zealdocs.org/download.html#windows) | [Oleg Shparber](https://github.com/trollixx) | [zealdocs/zeal-packaging](https://github.com/zealdocs/zeal-packaging/issues) |
 | [Scoop](https://github.com/lukesampson/scoop-extras/blob/master/zeal.json) || [lukesampson/scoop-extras](https://github.com/lukesampson/scoop-extras/issues) |
+
+## Information for package maintainers
