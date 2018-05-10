@@ -38,3 +38,6 @@
 * [Valadoc](https://valadoc.org/)
 * [Docs for Xcode](https://documancer.com/xcode/)
 * [devhints.io](https://devhints.io/) ([GitHub](https://github.com/rstacruz/cheatsheets))
+* [TLDR pages](https://tldr.sh/)
+* [bropages](http://bropages.org/)
+* [ReadTheMan](https://readtheman.io/)
