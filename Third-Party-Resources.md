@@ -41,3 +41,4 @@
 * [TLDR pages](https://tldr.sh/)
 * [bropages](http://bropages.org/)
 * [ReadTheMan](https://readtheman.io/)
+* http://devdocs.baznga.org/
