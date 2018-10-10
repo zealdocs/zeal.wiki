@@ -11,6 +11,7 @@
 * [ObsPy](http://docsets.obspy.org/)
 * [PostgreSQL](https://github.com/drbraden/pgdash)
 * [Preside CMS](https://docs.presidecms.com/download.html)
+* [PySide](https://github.com/Cronos87/pyside-docset-generator)
 * [rfcdash](https://github.com/willnorris/rfcdash/)
 * [Rhino Python Script](http://discourse.mcneel.com/t/rhino-python-dash-docset/6399) (doesn't work on Linux)
 * [scala-dash](https://github.com/cvogt/scala-dash) - a set of docsets for Scala, Slick, Spray, Play Framework, Sbt, Ammonite, cats, leaning scalaz, doobie, fastparse, Hand-on Scala.js, PPrint, ScalaTags, Scalatex, and uPickle.
