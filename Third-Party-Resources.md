@@ -26,7 +26,7 @@
 * [hynek/doc2dash](https://github.com/hynek/doc2dash) - Python app for generating docsets from Sphinx / pydoctor sources
 * [docset for gem](https://gist.github.com/toch/77ce4210e962cb73782d003a89f17dcd) - a Bash script to generate docsets from Ruby gems.
 * [doxytag2zealdb](https://gitlab.com/vedvyas/doxytag2zealdb) - creates a SQLite3 database from a Doxygen tag file to enable searchable Doxygen docsets with categorized entries.
-* [dash-haskell](https://github.com/jfeltz/dash-haskell)
+* [dash-haskell](https://github.com/jfeltz/dash-haskell) - dash docset builder for Haskell packages and cabal project dependencies.
 * [javadoc2dash](https://github.com/iamthechad/javadoc2dash)
 * [william8th/javadocset](https://github.com/william8th/javadocset/)
 * [kesselborn/rsdocs2docset](https://github.com/kesselborn/rsdocs2docset) - deprecated generator for Rust.
