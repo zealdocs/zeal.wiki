@@ -42,4 +42,6 @@
 * [TLDR pages](https://tldr.sh/)
 * [bropages](http://bropages.org/)
 * [ReadTheMan](https://readtheman.io/)
-* [DevDocs for GNOME Developers](http://devdocs.baznga.org/)
+* [GJS Docs](https://gjs-docs.gnome.org/) ([source](https://github.com/ptomato/devdocs))
+* [PyGObject API Reference](https://lazka.github.io/pgi-docs/)
+
