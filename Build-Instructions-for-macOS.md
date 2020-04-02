@@ -32,4 +32,4 @@ Zeal is now available to be run. If you want you can move it to your Application
 cp -Rp /usr/local/Cellar/zeal/*/Zeal.app ~/Applications/
 ```
 
-Thanks go out to [markwu](https://github.com/markwu/homebrew-personal) for providing the Homebrew formula to build Zeal and qt5-webkit.
+Thanks go out to [markwu](https://github.com/markwu/homebrew-personal) for providing the Homebrew formula to build Zeal and qt5-webkit. For detailed (and ongoing) discussion on building Zeal on macOS, see [this issue](https://github.com/zealdocs/zeal/issues/995).
