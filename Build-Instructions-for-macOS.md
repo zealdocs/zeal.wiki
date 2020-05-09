@@ -34,6 +34,7 @@
 1. Install Libarchive dependencies and setup environment variables 
 
     ```bash
+    brew install qt
     brew install libarchive
     export CMAKE_PREFIX_PATH=/usr/local/opt/qt5:/usr/local/opt/libarchive
     ```
