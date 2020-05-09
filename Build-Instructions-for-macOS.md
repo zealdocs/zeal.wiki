@@ -2,31 +2,55 @@
 >
 > Please avoid reporting issues you encounter on macOS, unless they are also reproducible on Linux or Windows.
 
-## Compiling dependencies
-
+## Prerequisites
 1. Install Xcode from the AppStore. If you installed the Xcode command line tools earlier (e.g. by installing Homebrew), run this:  
-    `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
+
+    ````bash
+    sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
+    ````
 2. Install [Homebrew](https://brew.sh/) to install/compile the dependencies and Zeal itself.
-3. Install/Compile Qt dependencies
+
+## Installing Zeal from Homebrew
+1. Install Qt dependencies
+
+    ```bash
+    brew install qt
+    brew install libarchive
+    ```
+2. Compile the latest development version of Zeal from Homebrew
+
     ```bash
     brew tap markwu/personal
-    brew install qt
+    brew install --HEAD zeal
+    ```
+3. Zeal is now available to be run. If you want you can move it to your Applications folder (not necessary if you run it through Spotlight or Alfred):
+
+    ```bash
+    cp -Rp /usr/local/Cellar/zeal/*/Zeal.app ~/Applications/
     ```
 
-## Compiling Zeal
+## Installing Zeal manually
 
-Compile the latest development version of Zeal:
+1. Install Libarchive dependencies and setup environment variables 
 
-```bash
-brew install --HEAD zeal
-```
+    ```bash
+    brew install libarchive
+    export CMAKE_PREFIX_PATH=/usr/local/opt/qt5:/usr/local/opt/libarchive
+    ```
+2. ompile the latest development version of Zeal manually
 
-## Installing Zeal
+    ```bash
+    git clone git clone https://github.com/zealdocs/zeal.git
+    cd zeal
+    mkdir build
+    cd build
+    cmake ..
+    make
+    ```
+3. Zeal is now available to be run, you can move it to your Applications folder:
 
-Zeal is now available to be run. If you want you can move it to your Applications folder (not necessary if you run it through Spotlight or Alfred):
+    ```bash
+    cp -Rp (your-zeal-path)/build/bin/Zeal.app ~/Applications/
+    ```
 
-```bash
-cp -Rp /usr/local/Cellar/zeal/*/Zeal.app ~/Applications/
-```
-
-Thanks go out to [markwu](https://github.com/markwu/homebrew-personal) for providing the Homebrew formula to build Zeal and qt5-webkit. For detailed (and ongoing) discussion on building Zeal on macOS, see [this issue](https://github.com/zealdocs/zeal/issues/995).
+Thanks go out to [markwu](https://github.com/markwu/homebrew-personal) for providing the Homebrew formula to build Zeal. For detailed (and ongoing) discussion on building Zeal on macOS, see [this issue](https://github.com/zealdocs/zeal/issues/995).
