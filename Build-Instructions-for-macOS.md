@@ -38,7 +38,7 @@
     brew install libarchive
     export CMAKE_PREFIX_PATH=/usr/local/opt/qt5:/usr/local/opt/libarchive
     ```
-2. ompile the latest development version of Zeal manually
+2. Compile the latest development version of Zeal manually
 
     ```bash
     git clone git clone https://github.com/zealdocs/zeal.git
