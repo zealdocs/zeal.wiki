@@ -11,10 +11,7 @@
     ```bash
     brew tap markwu/personal
     brew install qt
-    brew install qt5-webkit
     ```
-
-Compiling qt5-webkit will take a while.
 
 ## Compiling Zeal
 
