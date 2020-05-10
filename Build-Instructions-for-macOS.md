@@ -31,7 +31,7 @@
 
 ## Installing Zeal manually
 
-1. Install Libarchive dependencies and setup environment variables 
+1. Install Qt and Libarchive dependencies and setup environment variables 
 
     ```bash
     brew install qt
@@ -51,7 +51,7 @@
 3. Zeal is now available to be run, you can move it to your Applications folder:
 
     ```bash
-    cp -Rp (your-zeal-path)/build/bin/Zeal.app ~/Applications/
+    cp -Rp (your-zeal-clone-path)/build/bin/Zeal.app ~/Applications/
     ```
 
 Thanks go out to [markwu](https://github.com/markwu/homebrew-personal) for providing the Homebrew formula to build Zeal. For detailed (and ongoing) discussion on building Zeal on macOS, see [this issue](https://github.com/zealdocs/zeal/issues/995).
