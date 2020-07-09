@@ -6,7 +6,7 @@
 1. Install Xcode from the AppStore. If you installed the Xcode command line tools earlier (e.g. by installing Homebrew), run this:  
 
     ````bash
-    sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
+    sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
     ````
 2. Install [Homebrew](https://brew.sh/) to install/compile the dependencies and Zeal itself.
 
