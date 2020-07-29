@@ -4,13 +4,13 @@
 sudo dnf install -y \
   make cmake extra-cmake-modules gcc-c++ \
   desktop-file-utils libarchive-devel \
-  qt5-qtbase qt5-qtbase-devel qt5-qtwebkit-devel qt5-qtx11extras-devel \
+  qt5-qtbase qt5-qtbase-devel qt5-qtwebengine-devel qt5-qtx11extras-devel \
   sqlite-devel xcb-util-keysyms-devel \
   hicolor-icon-theme
 ```
 
 ### Red Hat Enterprise Linux / CentOS
-Before installing dependencies required for building Zeal, you will have to install/enable the [Extra Packages for Enterprise Linux (EPEL)](https://fedoraproject.org/wiki/EPEL) repository. This is currently required for `cmake3 cmake3-data qt5-qtwebkit-devel`.
+Before installing dependencies required for building Zeal, you will have to install/enable the [Extra Packages for Enterprise Linux (EPEL)](https://fedoraproject.org/wiki/EPEL) repository. This is currently required for `cmake3 cmake3-data qt5-qtwebengine-devel`.
 
 ```sh
 sudo yum install -y epel-release
@@ -21,7 +21,7 @@ Once the EPEL repository is available, you can install the required dependnecies
 sudo yum install -y \
   make cmake3 cmake3-data extra-cmake-modules gcc-c++ \
   desktop-file-utils libarchive-devel \
-  qt5-qtbase qt5-qtbase-devel qt5-qtwebkit-devel qt5-qtx11extras-devel \
+  qt5-qtbase qt5-qtbase-devel qt5-qtwebengine-devel qt5-qtx11extras-devel \
   sqlite-devel xcb-util-keysyms-devel \
   hicolor-icon-theme
 ```
