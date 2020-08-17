@@ -41,7 +41,7 @@
 2. Compile the latest development version of Zeal manually
 
     ```bash
-    git clone git clone https://github.com/zealdocs/zeal.git
+    git clone https://github.com/zealdocs/zeal.git
     cd zeal
     mkdir build
     cd build
