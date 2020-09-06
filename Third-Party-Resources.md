@@ -45,4 +45,5 @@
 * [ReadTheMan](https://readtheman.io/)
 * [GJS Docs](https://gjs-docs.gnome.org/) ([source](https://github.com/ptomato/devdocs))
 * [PyGObject API Reference](https://lazka.github.io/pgi-docs/)
+* [OWASP Cheatsheets](https://github.com/OWASP/CheatSheetSeries)
 
