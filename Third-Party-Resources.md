@@ -4,6 +4,7 @@
 * [D/Phobos](https://github.com/trishume/d-phobos-docset)
 * [Git](https://github.com/iamaziz/git-dash)
 * [GTK-Zeal-Docset](https://github.com/AhmadHamzeei/GTK-Zeal-Docset)
+* [Intel x86 and IA-32 instruction docset](https://github.com/Holzhaus/x86doc-docset)
 * [Jekyll](https://github.com/damir-cuturic/jekyll.docset)
 * [Kotlin](https://github.com/sirlantis/kotlin-docset)
 * [Lucee](http://docs.lucee.org/download.html)
