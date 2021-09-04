@@ -16,7 +16,7 @@ Before installing dependencies required for building Zeal, you will have to inst
 sudo yum install -y epel-release
 ```
 
-Once the EPEL repository is available, you can install the required dependnecies as shown below.
+Once the EPEL repository is available, you can install the required dependencies as shown below.
 ```sh
 sudo yum install -y \
   make cmake3 cmake3-data extra-cmake-modules gcc-c++ \
