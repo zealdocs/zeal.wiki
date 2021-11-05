@@ -17,7 +17,9 @@
     brew tap markwu/personal
     brew install --HEAD zeal
     ```
-3. Zeal is now available to be run. If you want you can move it to your Applications folder (not necessary if you run it through Spotlight or Alfred):
+> Brew will automatically install the dependency `qt@5` and `libarchive` for you
+
+2. Zeal is now available to be run. If you want you can move it to your Applications folder (not necessary if you run it through Spotlight or Alfred):
 
     ```bash
     cp -Rp /usr/local/Cellar/zeal/*/Zeal.app ~/Applications/
