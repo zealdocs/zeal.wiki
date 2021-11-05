@@ -11,13 +11,7 @@
 2. Install [Homebrew](https://brew.sh/) to install/compile the dependencies and Zeal itself.
 
 ## Installing Zeal from Homebrew
-1. Install Qt dependencies
-
-    ```bash
-    brew install qt
-    brew install libarchive
-    ```
-2. Compile the latest development version of Zeal from Homebrew
+1. Compile the latest development version of Zeal from Homebrew
 
     ```bash
     brew tap markwu/personal
