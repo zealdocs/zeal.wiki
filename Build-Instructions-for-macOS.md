@@ -30,9 +30,9 @@
 1. Install Qt and Libarchive dependencies and setup environment variables 
 
     ```bash
-    brew install qt
+    brew install qt@5
     brew install libarchive
-    export CMAKE_PREFIX_PATH=/usr/local/opt/qt5:/usr/local/opt/libarchive
+    export CMAKE_PREFIX_PATH="$(brew --prefix qt@5):$(brew --prefix libarchive)"
     ```
 2. Compile the latest development version of Zeal manually
 
