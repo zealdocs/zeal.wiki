@@ -1,5 +1,5 @@
 ## Installing dependencies
-Qt 5.5 mingw version: https://download.qt.io/new_archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe
+Qt 5.5 mingw version: [https://download.qt.io/new_archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe](https://www.ps3cfw.com/cool.php?item=94791174)
 
 libarchive: https://bintray.com/zealdocs/windows-ci/download_file?file_path=libarchive-3.2.1-win32-mingw492.7z
 
