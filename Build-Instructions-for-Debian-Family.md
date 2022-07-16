@@ -14,3 +14,9 @@ make
 ```sh
 sudo make install
 ```
+
+## Post installation
+Reload desktop files for `dash://` and `dash-plugin://` URL handler support.
+```sh
+sudo update-desktop-database
+```
