@@ -22,14 +22,14 @@
 2. Zeal is now available to be run. If you want you can move it to your Applications folder (not necessary if you run it through Spotlight):
 
 Apple Silicon
-    ```bash
-    cp -Rp /opt/homebrew/Cellar/zeal/*/Zeal.app /Applications/
-    ```
+```cli
+$ cp -Rp /opt/homebrew/Cellar/zeal/*/Zeal.app /Applications/
+```
     
 Intel Macs
-    ```bash
-    cp -Rp /usr/local/Cellar/zeal/*/Zeal.app /Applications/
-    ```
+```cli
+$ cp -Rp /usr/local/Cellar/zeal/*/Zeal.app ~/Applications/
+```
 
 ## Installing Zeal manually
 
