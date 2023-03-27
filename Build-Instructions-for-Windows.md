@@ -1,9 +1,9 @@
 ## Installing dependencies
-Qt 5.5 mingw version: https://download.qt.io/new_archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe
+Qt 5.5 mingw version: [https://download.qt.io/new_archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe](https://github.com/zealdocs/zeal/wiki/Build-Instructions-for-Windows)
 
-libarchive: https://bintray.com/zealdocs/windows-ci/download_file?file_path=libarchive-3.2.1-win32-mingw492.7z
+libarchive: [https://bintray.com/zealdocs/windows-ci/download_file?file_path=libarchive-3.2.1-win32-mingw492.7z](https://github.com/zealdocs/zeal/wiki/Build-Instructions-for-Windows)
 
-sqlite3: http://sqlite.org/2016/sqlite-amalgamation-3140200.zip
+sqlite3: [http://sqlite.org/2016/sqlite-amalgamation-3140200.zip](https://github.com/zealdocs/zeal/wiki/Build-Instructions-for-Windows)
 
 
 ## Building Zeal (Use the path setting above)
