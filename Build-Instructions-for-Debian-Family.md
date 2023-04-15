@@ -1,22 +1,42 @@
-## Installing dependencies
-```sh
-sudo apt-get install cmake extra-cmake-modules libqt5webkit5-dev libqt5x11extras5-dev libarchive-dev libsqlite3-dev libxcb-keysyms1-dev qtwebengine5-dev
+## Dependencies
+
+Install the base build dependencies first:
+
+```shell
+sudo apt-get install cmake extra-cmake-modules libarchive-dev libsqlite3-dev libxcb-keysyms1-dev ninja-build
 ```
 
-## Building Zeal
-```sh
-mkdir build && cd build
-cmake ..
-make
+For build against Qt 6 install the following packages:
+
+```shell
+sudo apt-get install libgl1-mesa-dev libqt6opengl6-dev qt6-base-private-dev qt6-webengine-dev qt6-webengine-dev-tools
+```
+
+For Qt 5 the list is different:
+
+```shell
+sudo apt-get install libqt5x11extras5-dev qt5-default qtwebengine5-dev
+```
+
+## Build
+
+Run the following commands to configure and build:
+
+```shell
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo
+cmake --build build
 ```
 
 ## Installation
-```sh
-sudo make install
+
+```shell
+sudo cmake --install build
 ```
 
-## Post installation
-Reload desktop files for `dash://` and `dash-plugin://` URL handler support.
-```sh
+## Post Installation
+
+Reload desktop files for `dash://` and `dash-plugin://` URL handler support:
+
+```shell
 sudo update-desktop-database
 ```
