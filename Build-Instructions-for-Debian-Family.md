@@ -12,6 +12,11 @@ For build against Qt 6 install the following packages:
 sudo apt-get install libgl1-mesa-dev libqt6opengl6-dev qt6-base-private-dev qt6-webengine-dev qt6-webengine-dev-tools
 ```
 
+Runtime dependency. If you don't have it you'll run into a `Could not find QtWebEngineProcess` error (confirmed on Ubuntu 22.04)
+```shell
+sudo apt-get install libqt6webenginecore6-bin
+```
+
 For Qt 5 the list is different:
 
 ```shell
