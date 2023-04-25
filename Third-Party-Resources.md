@@ -2,6 +2,7 @@
 * [Aurelia](https://github.com/riddla/aurelia-docset)
 * [Crystal](https://github.com/5t111111/crystal-dash-docset)
 * [D/Phobos](https://github.com/trishume/d-phobos-docset)
+* [Dlang](https://github.com/ccmywish/d-docset)
 * [Git](https://github.com/iamaziz/git-dash)
 * [GTK-Zeal-Docset](https://github.com/AhmadHamzeei/GTK-Zeal-Docset)
 * [Intel x86 and IA-32 instruction docset](https://github.com/Holzhaus/x86doc-docset)
