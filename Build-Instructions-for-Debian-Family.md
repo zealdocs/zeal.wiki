@@ -3,7 +3,7 @@
 Install the base build dependencies first:
 
 ```shell
-sudo apt-get install cmake extra-cmake-modules libarchive-dev libsqlite3-dev libxcb-keysyms1-dev ninja-build
+sudo apt-get install cmake extra-cmake-modules libarchive-dev libsqlite3-dev libxcb-keysyms1-dev ninja-build libxkbregistry-dev
 ```
 
 For build against Qt 6 install the following packages:
