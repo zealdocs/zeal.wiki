@@ -36,9 +36,10 @@ $ cp -Rp /usr/local/Cellar/zeal/*/Zeal.app ~/Applications/
 1. Install Qt and Libarchive dependencies and setup environment variables 
 
     ```bash
-    brew install qt@5
+    brew install qt@6
     brew install libarchive
-    export CMAKE_PREFIX_PATH="$(brew --prefix qt@5):$(brew --prefix libarchive)"
+    brew install vulkan-headers
+    export CMAKE_PREFIX_PATH="$(brew --prefix qt@6):$(brew --prefix libarchive):$(brew --prefix vulkan-headers)"
     ```
 2. Compile the latest development version of Zeal manually
 
@@ -46,14 +47,13 @@ $ cp -Rp /usr/local/Cellar/zeal/*/Zeal.app ~/Applications/
     git clone https://github.com/zealdocs/zeal.git
     cd zeal
     mkdir build
-    cd build
-    cmake ..
-    make
+    cmake -S . -B build
+    cmake --build build --config Release --parallel
     ```
 3. Zeal is now available to be run, you can move it to your Applications folder:
 
     ```bash
-    cp -Rp (your-zeal-clone-path)/build/bin/Zeal.app ~/Applications/
+    cp -Rp (your-zeal-clone-path)/build/Zeal.app ~/Applications/
     ```
 
 Thanks go out to [markwu](https://github.com/markwu/homebrew-personal) for providing the Homebrew formula to build Zeal. For detailed (and ongoing) discussion on building Zeal on macOS, see [this issue](https://github.com/zealdocs/zeal/issues/995).
