@@ -34,6 +34,7 @@ Some plugins offer integration with portable version. For that they simply pass 
 
 ```shell
 zeal "dash://QString"
+```
 
 ## Further Reading
 
