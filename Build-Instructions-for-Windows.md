@@ -46,7 +46,7 @@ Installing official [Qt SDK](https://www.qt.io/download-qt-installer-oss) is rec
 Alternatively, [aqtinstall](https://github.com/miurahr/aqtinstall) is a handy tool to download official Qt binaries without installer:
 
 ```powershell
-aqt install-qt -O c:/dev/qt windows desktop 6.5.2 win64_msvc2019_64 --modules qtwebchannel qtwebengine qtpositioning qtimageformats
+aqt install-qt -O c:/dev/qt windows desktop 6.9.2 win64_msvc2022_64 --modules qtwebchannel qtwebengine qtpositioning qtimageformats
 ```
 
 ## Build Zeal
