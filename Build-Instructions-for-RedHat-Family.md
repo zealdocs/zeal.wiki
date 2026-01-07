@@ -42,5 +42,5 @@ mkdir build && cd build \
 ## Installation
 This step is common for both Fedora and Enterprise Linux distros.
 ```sh
-sudo make install
+sudo cmake --install build
 ```
