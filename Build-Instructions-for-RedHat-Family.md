@@ -4,7 +4,7 @@
 sudo dnf install -y \
   make cmake extra-cmake-modules gcc-c++ \
   desktop-file-utils libarchive-devel \
-  qt5-qtbase qt5-qtbase-devel qt5-qtwebengine-devel qt5-qtx11extras-devel \
+  qt6-qtbase qt6-qtbase-devel qt6-qtwebengine-devel qt6-qtbase-private-devel \
   sqlite-devel xcb-util-keysyms-devel \
   hicolor-icon-theme
 ```
