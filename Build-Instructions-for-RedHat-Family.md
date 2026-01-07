@@ -29,8 +29,8 @@ sudo yum install -y \
 ## Building Zeal
 ### Fedora
 ```sh
-mkdir build && cd build \
-    && cmake ../ && make
+cmake -B build
+cmake --build build
 ```
 
 ### Red Hat Enterprise Linux / CentOS
