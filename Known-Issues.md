@@ -26,19 +26,29 @@ Zeal crashes immediately on launch with `malloc(): invalid size (unsorted)` or s
 
 See: [#1769](https://github.com/zealdocs/zeal/issues/1769)
 
-## Font rendering issues on Linux (Wayland / fractional scaling)
+## Display scaling issues on Linux (HiDPI, fractional scaling, Wayland)
 
-Fonts may appear blurry or garbled on Linux with Wayland and fractional display scaling.
+Zeal may appear too small, too large, or have blurry/garbled fonts on Linux with HiDPI displays or fractional scaling. These are Qt issues related to how the platform plugin handles display scaling.
 
-**Workaround:** Run Zeal with:
+**Workarounds:**
 
-```shell
-QT_SCALE_FACTOR_ROUNDING_POLICY="RoundPreferFloor" zeal
-```
+- Blurry or garbled fonts with fractional scaling:
 
-To make it permanent, add the variable to the `Exec` line in your `.desktop` file or set it in your environment.
+  ```shell
+  QT_SCALE_FACTOR_ROUNDING_POLICY="RoundPreferFloor" zeal
+  ```
 
-See: [#1656](https://github.com/zealdocs/zeal/issues/1656)
+- UI too small on HiDPI:
+
+  ```shell
+  QT_SCALE_FACTOR=2 zeal
+  ```
+
+To make these permanent, add the variable to the `Exec` line in your `.desktop` file or set it in your environment.
+
+For a full list of Qt scaling options, see [Qt High DPI Environment Variables](https://doc.qt.io/qt-6/highdpi.html#environment-variable-reference).
+
+See: [#1656](https://github.com/zealdocs/zeal/issues/1656), [#1578](https://github.com/zealdocs/zeal/issues/1578)
 
 ## HTTPS downloads fail behind an authenticated proxy
 
