@@ -27,8 +27,13 @@ export CMAKE_PREFIX_PATH=$(qvm prefix 6.10.2)
 ```
 
 Alternatively, use the [official Qt online
-installer](https://www.qt.io/download-qt-installer) and point
-`CMAKE_PREFIX_PATH` at its installation prefix.
+installer](https://www.qt.io/download-qt-installer) or
+[aqtinstall](https://github.com/miurahr/aqtinstall), and point
+`CMAKE_PREFIX_PATH` at the installation prefix:
+
+```shell
+aqt install-qt mac desktop 6.10.2 clang_64 -m qtpositioning qtwebchannel qtwebengine
+```
 
 ## Building Zeal
 
