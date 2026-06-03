@@ -17,6 +17,7 @@ docsets generously provided by [@Kapeli](https://github.com/Kapeli).
   * [[How to Get a Stack Trace]]
 * Document Formats:
   * [[Dash Docset Format]]
+  * [[Dash Feed Format]]
   * [[Xcode Docset Format]]
   * [[Xcode Feed Format]]
   * [[Other Formats]]
