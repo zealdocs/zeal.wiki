@@ -1,59 +1,49 @@
-> **Notice:** Be aware that there is [no official support](https://github.com/zealdocs/zeal/issues/24#issue-17915169) for macOS. You can still try to build Zeal manually, but that is not guaranteed to work.
->
-> Please avoid reporting issues you encounter on macOS, unless they are also reproducible on Linux or Windows.
+> [!NOTE]
+> macOS is [not officially supported](https://github.com/zealdocs/zeal/issues/24#issue-17915169).
 
-## Prerequisites
-1. Install Xcode from the AppStore. If you installed the Xcode command line tools earlier (e.g. by installing Homebrew), run this:  
+## Build Dependencies
 
-````cli
-$ sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
-````
-2. Install [Homebrew](https://brew.sh/) to install/compile the dependencies and Zeal itself.
+Install the Xcode Command Line Tools (`xcode-select --install`) or full
+Xcode, and [Homebrew](https://brew.sh/). Then install the build tools and
+libraries:
 
-## Installing Zeal from Homebrew
-1. Compile the latest development version of Zeal from Homebrew
-
-```cli
-$ brew tap koraysels/personal
-$ brew install --HEAD zeal
-```
-> Brew will automatically install the dependency `qt@5` and `libarchive` for you
-
-2. Zeal is now available to be run. If you want you can move it to your Applications folder (not necessary if you run it through Spotlight):
-
-Apple Silicon
-```cli
-$ cp -Rp /opt/homebrew/Cellar/zeal/*/Zeal.app /Applications/
-```
-    
-Intel Macs
-```cli
-$ cp -Rp /usr/local/Cellar/zeal/*/Zeal.app ~/Applications/
+```shell
+brew install cmake ninja cpp-httplib libarchive tomlplusplus
 ```
 
-## Installing Zeal manually
+Homebrew-installed dependencies are discovered by the build system
+automatically; no environment variables are needed for them.
 
-1. Install Qt and Libarchive dependencies and setup environment variables 
+### Qt
 
-    ```bash
-    brew install qt@6
-    brew install libarchive
-    brew install vulkan-headers
-    export CMAKE_PREFIX_PATH="$(brew --prefix qt@6):$(brew --prefix libarchive):$(brew --prefix vulkan-headers)"
-    ```
-2. Compile the latest development version of Zeal manually
+Qt 6.4.2 or later is required at the time of writing; the
+[README](https://github.com/zealdocs/zeal#build-dependencies) lists the
+current minimum. The recommended way to install Qt is
+[qvm](https://github.com/trollixx/qvm):
 
-    ```bash
-    git clone https://github.com/zealdocs/zeal.git
-    cd zeal
-    mkdir build
-    cmake -S . -B build
-    cmake --build build --config Release --parallel
-    ```
-3. Zeal is now available to be run, you can move it to your Applications folder:
+```shell
+qvm install 6.10.2 --modules qtpositioning,qtwebchannel,qtwebengine
+export CMAKE_PREFIX_PATH=$(qvm prefix 6.10.2)
+```
 
-    ```bash
-    cp -Rp (your-zeal-clone-path)/build/Zeal.app ~/Applications/
-    ```
+Alternatively, use the [official Qt online
+installer](https://www.qt.io/download-qt-installer) and point
+`CMAKE_PREFIX_PATH` at its installation prefix.
 
-Thanks go out to [markwu](https://github.com/markwu/homebrew-personal) for providing the Homebrew formula to build Zeal. For detailed (and ongoing) discussion on building Zeal on macOS, see [this issue](https://github.com/zealdocs/zeal/issues/995).
+## Building Zeal
+
+Get the source code, then configure and build with CMake presets:
+
+```shell
+git clone https://github.com/zealdocs/zeal.git
+cd zeal
+cmake --preset release
+cmake --build --preset release
+```
+
+The resulting application bundle is placed in `build/release`; copy it to
+the Applications folder if desired:
+
+```shell
+cp -Rp build/release/Zeal.app /Applications/
+```
