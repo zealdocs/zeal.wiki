@@ -4,7 +4,7 @@ docsets generously provided by [@Kapeli](https://github.com/Kapeli).
 
 ## Contents
 
-* [[Build Instructions]]:
+* Build Instructions:
   * [[Linux|Build Instructions for Linux]]
   * [[Windows|Build Instructions for Windows]]
   * [[macOS|Build Instructions for macOS]] (unsupported)
