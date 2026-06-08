@@ -102,9 +102,25 @@ Qt 6.8):
 aqt install-qt windows_arm64 desktop 6.10.2 win64_msvc2022_arm64 -m qtpositioning qtwebchannel qtwebengine
 ```
 
-Make Qt discoverable by CMake by setting the `CMAKE_PREFIX_PATH`
-environment variable to the Qt installation prefix. With qvm the prefix is
-printed by `qvm prefix 6.10.2`; the official installer layout looks like
+Make Qt discoverable by activating it with `qvm env`, which prepends the
+installation prefix to `CMAKE_PREFIX_PATH` and the Qt `bin` directory to
+`PATH` (so `qmake`, `windeployqt`, and friends resolve too). It emits
+shell-specific commands; in PowerShell:
+
+```powershell
+qvm env 6.10.2 | Out-String | Invoke-Expression
+```
+
+Pass `--shell bash`, `--shell fish`, or `--shell nu` to target the other
+shells `vsenv` supports. To run a single command in the Qt environment
+without changing the current shell, use `qvm exec`:
+
+```shell
+qvm exec 6.10.2 -- cmake --preset release
+```
+
+With the official installer there is no such helper; set
+`CMAKE_PREFIX_PATH` to the installation prefix yourself, which looks like
 `c:\Qt\6.10.2\msvc2022_64` (or `c:\Qt\6.10.2\msvc2022_arm64`).
 
 ## Building Zeal
