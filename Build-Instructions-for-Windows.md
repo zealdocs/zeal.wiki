@@ -112,7 +112,7 @@ qvm env 6.10.2 | Out-String | Invoke-Expression
 ```
 
 Pass `--shell bash`, `--shell fish`, or `--shell nu` to target the other
-shells `vsenv` supports. To run a single command in the Qt environment
+shells `qvm` supports. To run a single command in the Qt environment
 without changing the current shell, use `qvm exec`:
 
 ```shell
